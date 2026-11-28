@@ -5,7 +5,7 @@
     "_generator": {
       "name": "bicep",
       "version": "0.38.33.27573",
-      "templateHash": "12244763297630931439"
+      "templateHash": "10427263532890466818"
     }
   },
   "parameters": {
@@ -95,9 +95,9 @@
       }
     ],
     "$fxv#0": "higateargus.azurecr.io",
-    "$fxv#1": "higateargus.azurecr.io/argus@sha256:bbff69be33a235796cab7cdebb72ce2e127ab0bc299aebffa430a73475b7736a",
-    "$fxv#2": "0.2.33",
-    "$fxv#3": "https://github.com/Higate-Security/argus-connect/releases/download/v0.2.33/argus-connect-0.2.33.zip",
+    "$fxv#1": "higateargus.azurecr.io/argus@sha256:253da1906244566930af0669cc562f00e2378088ca988cfaaedc0fe9f8199990",
+    "$fxv#2": "0.2.35",
+    "$fxv#3": "https://github.com/Higate-Security/argus-connect/releases/download/v0.2.35/argus-connect-0.2.35.zip",
     "$fxv#4": "26e42d9a4f84234f44a508e4f441fbf638d73db0cc66fde708a1a3ba35211ef7",
     "releaseRegistry": "[variables('$fxv#0')]",
     "suffix": "[uniqueString(resourceGroup().id)]",

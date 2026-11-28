@@ -1,6 +1,6 @@
 # Install Argus in your own Azure
 
-Argus 0.2.33. This guide takes you from an empty Azure subscription to Argus's sign-in page.
+Argus 0.2.35. This guide takes you from an empty Azure subscription to Argus's sign-in page.
 
 ## 1. What it builds, and what it costs
 
@@ -42,7 +42,7 @@ $rg = 'argus'
 $region = 'eastus'
 $addresses = @('203.0.113.10')
 $user = 'THE_USER_NAME_HIGATE_SENT'
-$template = 'https://raw.githubusercontent.com/Higate-Security/argus-connect/v0.2.33/azuredeploy.json'
+$template = 'https://raw.githubusercontent.com/Higate-Security/argus-connect/v0.2.35/azuredeploy.json'
 $registry = 'higateargus.azurecr.io'
 $params = $null
 if (Set-AzContext -Subscription $subscription -ErrorAction SilentlyContinue) {
@@ -89,7 +89,7 @@ if ($params) {
 
 Or use the portal:
 
-[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FHigate-Security%2Fargus-connect%2Fv0.2.33%2Fazuredeploy.json)
+[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FHigate-Security%2Fargus-connect%2Fv0.2.35%2Fazuredeploy.json)
 
 Choose the resource group, then fill in **Allowed Addresses** as a list, like `["203.0.113.10"]`, **Registry Username**
 and **Registry Password**. Leave the rest as it is. The portal doesn't check the password with the registry: a wrong
@@ -159,10 +159,10 @@ Undo-AzKeyVaultRemoval -VaultName $vault.VaultName -ResourceGroupName $rg -Locat
 
 ## Checking the template
 
-The template for this release is `azuredeploy.json`, SHA-256 `1c1e22c1342d4b7e82ac003e40a7f16c4d5e04f4a85db76119b232874507350d`. In Cloud Shell:
+The template for this release is `azuredeploy.json`, SHA-256 `91b848f5a28068115066728eda75f60571cc769edbb076ab1de65998cb6de378`. In Cloud Shell:
 
 ```powershell
-$template = 'https://raw.githubusercontent.com/Higate-Security/argus-connect/v0.2.33/azuredeploy.json'
+$template = 'https://raw.githubusercontent.com/Higate-Security/argus-connect/v0.2.35/azuredeploy.json'
 Invoke-WebRequest -Uri $template -OutFile ./azuredeploy.json
 (Get-FileHash ./azuredeploy.json -Algorithm SHA256).Hash
 ```
